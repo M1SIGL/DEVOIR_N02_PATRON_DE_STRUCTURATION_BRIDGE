@@ -1,0 +1,41 @@
+Structure du dossier pour le volume New Volume
+Le numéro de série du volume est 4445-4ACE
+D:.
+|   arborescence.txt
+|   README.md
+|   
++---.vscode
+|       settings.json
+|       
++---lib
+\---src
+    |   Modele_generique_patron_bridge.dia
+    |   Modele_generique_patron_bridge.dia~
+    |   Modele_generique_patron_bridge.jpeg
+    |   
+    +---exemple_du_cours
+    |       Bleu.java
+    |       Cercle.java
+    |       Client.java
+    |       Couleur.java
+    |       Exemple_du_cours.dia
+    |       Exemple_du_cours.dia~
+    |       Exemple_du_cours.jpeg
+    |       Forme.java
+    |       Rectangle.java
+    |       Rouge.java
+    |       
+    \---exemple_du_cours_modifie
+            Bleu.java
+            Cercle.java
+            Client.java
+            Couleur.java
+            Exemple_du_cours_modifier.dia
+            Exemple_du_cours_modifier.dia~
+            Exemple_du_cours_modifier.jpeg
+            Forme.java
+            Rectangle.java
+            Rouge.java
+            Triangle.java
+            Vert.java
+            
